@@ -1,16 +1,27 @@
-## Hi there 👋
+# Olá, eu sou a Graciele Braz Soares 👋
 
-<!--
-**b-graci/b-graci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Trabalho com **dados e automação em ambiente industrial** e curso **Engenharia da Computação na UFOP**.
 
-Here are some ideas to get you started:
+No meu dia a dia construo dashboards de indicadores, trato bases de dados e automatizo rotinas que antes eram manuais — usando Power BI, Excel avançado, Power Automate e Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## O que eu faço
+
+- 📊 **Business Intelligence:** Power BI, DAX, Power Query, KPIs e storytelling com dados
+- 🤖 **Automação:** Python, Power Automate, VBA, Office Scripts e Google Apps Script
+- 🧾 **Processamento de documentos:** separação e tratamento de PDFs, padronização de arquivos em massa
+- 🌐 **Web:** HTML, CSS e JavaScript
+- 🛠️ **Suporte de TI:** Windows, impressoras, relógios de ponto e rede básica
+
+## Projetos em destaque
+
+- **[SymbioAudit](https://github.com/b-graci/SymbioAudit)** — protótipo de plataforma de auditoria ESG e Indústria 5.0
+- **[Projetos-Python](https://github.com/b-graci/Projetos-Python)** — automações e scripts em Python
+- **[Projeto-Sites](https://github.com/b-graci/Projeto-Sites)** — projetos web em HTML e CSS
+
+## Formação
+
+- Engenharia da Computação — UFOP (em andamento)
+- Tecnologia em Gestão de Recursos Humanos — Unopar
+- Técnico em Tecnologia da Informação
+
+📍 João Monlevade / Rio Piracicaba — MG, Brasil
